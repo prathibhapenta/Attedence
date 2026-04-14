@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* PAGE CONTAINER */
+.attendance-container {
+  width: 90%;              
+  margin: 20px auto;       
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+  background: #f8fafc;
+}
+
+/* TITLE */
+.attendance-container h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+/* TABLE WRAPPER */
+.table-wrapper {
+  width: 100%;             
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  overflow-x: auto;       
+}
+
+/* TABLE */
+table {
+  width: 100%;             
+  border-collapse: collapse;
+}
+
+/* HEADER */
+thead {
+  background: #1e293b;
+  color: white;
+}
+
+th {
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+/* CELLS */
+td {
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+  color: #334155;
+}
+
+/* ROW HOVER */
+tbody tr:hover {
+  background: #f1f5f9;
+  transition: 0.2s;
+}
+
+/* STATUS BADGES */
+.status-present {
+  color: #16a34a;
+  font-weight: 700;
+}
+
+.status-absent {
+  color: #ef4444;
+  font-weight: 700;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: 500;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+  transform: scale(1.05);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .attendance-container {
+    width: 95%;
+  }
+}

@@ -1,0 +1,12 @@
+.admin-wrapper {
+  display: flex;
+}
+
+/* right side content */
+.admin-main {
+  margin-left: 240px;
+  width: calc(100% - 240px);
+  min-height: 100vh;
+  background: #f1f5f9;
+  padding: 20px;
+}

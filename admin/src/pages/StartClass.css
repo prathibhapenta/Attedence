@@ -1,0 +1,55 @@
+/* Page container */
+.start-class-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 30px;
+}
+
+/* Heading */
+.start-class-container h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+/* Input field */
+.start-class-container input {
+  width: 300px;
+  padding: 12px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+/* Input focus */
+.start-class-container input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+}
+
+/* Button */
+.start-class-container button {
+  padding: 12px 20px;
+  background: #38bdf8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Button hover */
+.start-class-container button:hover {
+  background: #0ea5e9;
+  transform: translateY(-1px);
+}
+
+/* Button active */
+.start-class-container button:active {
+  transform: scale(0.98);
+}
